@@ -26,4 +26,4 @@ We've provided a chef cookbook for this extension to set the necessary propertie
 
 Even if you do not yet have a CoreMedia LiveContext workspace, you can still add some test CoreMedia fragments into your Magento system to see how the integration works on the Magento side.
 We've provided a testsytem with fragments that you can insert into your Magento system via the CoreMedia widgets in this repository. 
-Follow the [Magento Intstallation](WikiMagentoInstallation.md) guide to install the widgets using the testsystem configuration.
+Follow the [Magento Intstallation](Magento-Installation) guide to install the widgets using the testsystem configuration.
