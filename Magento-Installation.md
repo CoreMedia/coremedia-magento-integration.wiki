@@ -175,7 +175,7 @@ It is also better to restrict the write access to the `app/etc` folder.
      
 Now you can visit the Luma site(Magento demo website) from the browser. 
     
-####Adding the Magento LC Connector
+#### Adding the Magento LC Connector
 
 In order to get the CMS components in the Luma Site there are a few steps to be performed. 
 First copy the folder magento-connector into your remote machine: `path/to/workspace/modules/extensions/magento/magento-connector`. 
@@ -195,7 +195,7 @@ In the backend configuration, set the hostname to `labs.coremedia.com` with the 
 
 This enables to get the Coremedia content in the Luma Site.
 
-#####Creating Widgets
+##### Creating Widgets
 
 There is a SQL Script provided in the Magento Connector folder. 
 You could simply run the SQL Script to create widgets but only if you have not customized your Magento widgets. 
