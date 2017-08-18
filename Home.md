@@ -8,7 +8,7 @@ This module is a guide to integrating CoreMedia LiveContext with Magento Commerc
 
 ## Magento Installation
 
-The documentation on the [Magento Installation](WikiMagentoInstallation.md) page describes how to install a Magento Commerce system in Version 2. 
+The documentation on the [Magento Installation](Magento-Installation) page describes how to install a Magento Commerce system in Version 2. 
 This tutorial uses a basic installation of Magento including the Luma storefront provided as demo content within Magento. 
 
 This guide will also walk you through the installation of the CoreMedia widgets in the Magento system. 
@@ -17,7 +17,7 @@ These widgets will make it possible to add CoreMedia content to your Magento pag
 ## CoreMedia Magento Extension
 
 The code in this repository contains an extension to CoreMedia LiveContext which enables CoreMedia customers to access and enhance Magento content within the CoreMedia Studio. 
-The installation instructions for a clean CoreMedia LiveContext workspace with the Magento extension can be found here: [CoreMedia Magento Extension Installation](WikiCMExtensionInstallation.md).
+The installation instructions for a clean CoreMedia LiveContext workspace with the Magento extension can be found here: [CoreMedia Magento Extension Installation](CoreMedia-Extension-Installation).
 
 If you already have a CoreMedia LiveContext workspace, please see our documentation for enabling extensions. 
 We've provided a chef cookbook for this extension to set the necessary properties for Magento in the CoreMedia applications. 
