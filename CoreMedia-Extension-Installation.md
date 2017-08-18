@@ -17,12 +17,13 @@ Clone the public repository with the Magento Extension and Magento deployment sc
 You should have the following active profiles in your .m2/settings. 
 
 ```
-  <activeProfiles>
-    <activeProfile>snapshots</activeProfile>
+     <activeProfiles>
+        <activeProfile>snapshots</activeProfile>
 	<activeProfile>contributions</activeProfile>
 	<activeProfile>default</activeProfile> 
-  </activeProfiles>
-```using the CAE configuration as follows: 
+    </activeProfiles>
+```
+using the CAE configuration as follows: 
 
 This extension works as-is for CoreMedia LiveContext SAP Hybris installations works and for IBM Websphere Commerce installations if the IBM components in the workspace are disabled.
 Refer to [this link](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/projectExtensions.html) to check how to disable extensions using the Coremedia Extension Tool. 
