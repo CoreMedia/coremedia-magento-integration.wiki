@@ -4,7 +4,7 @@
 
 This module is a guide to integrating CoreMedia LiveContext with Magento Commerce system. For more information, see the repository README.
 
-This document is a walk-through to setup a Magento machine and to integrate the CoreMedia widgets into the Magento system. 
+This document is a walk-through to setup a Magento machine and to integrate the CoreMedia widgets into the Magento system. We've tested this with [Magento Open Source](https://magento.com/products/open-source) Version 2.1.7. 
 
 ## Documentation
 
