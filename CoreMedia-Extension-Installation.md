@@ -151,6 +151,6 @@ Now you can verify the deployment by checking the Studio and have the following 
 
 Other useful links
 
-    - [https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html)
-    - [https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html)
-    - [Magento Installation with CoreMedia Widget](https://github.com/CoreMedia/coremedia-magento-integration/wiki/Magento-Installation)
+[https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html)
+[https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html)
+[Magento Installation with CoreMedia Widget](https://github.com/CoreMedia/coremedia-magento-integration/wiki/Magento-Installation)
