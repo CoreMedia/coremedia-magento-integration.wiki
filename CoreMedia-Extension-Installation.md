@@ -147,10 +147,10 @@ cm64 serverimport -u admin -p admin --url http://ip-of-machine/coremedia/ior --b
 
 Now you can verify the deployment by checking the Studio and have the following library structure. 
 
-[Product Development > DXP-Blueprint with Magento > image2017-8-11 16:2:21.png]
+![Studio with Magento](https://confluence.coremedia.com/download/attachments/92538327/image2017-8-11%2016%3A2%3A21.png?version=1&modificationDate=1502460141742&api=v2)
 
 Other useful links
 
-    - https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html
-    - https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html
-    - Magento Installation with CoreMedia Widget
+    - [https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Prerequisites.html)
+    - [https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/Quickstart.html)
+    - [Magento Installation with CoreMedia Widget](https://github.com/CoreMedia/coremedia-magento-integration/wiki/Magento-Installation)
