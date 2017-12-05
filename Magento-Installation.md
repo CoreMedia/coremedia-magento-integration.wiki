@@ -148,7 +148,13 @@ Change the parameters for the installation for your convenience. The follwoing i
     
    - db-password - This will be the password you configured for the magento MySQL user.
  
- The installation script takes some time and at the end of the execution of the scripts, you will see success messages. Take a note of the Magento Admin URI. Use this URI to login to the Admin panel of Magento System. Use the `admin-username` and `admin-password` to login to the Magento systemon your browser.
+ The installation script takes some time and at the end of the execution of the scripts, you will see success messages. Take a note of the Magento Admin URI. 
+
+Before using this URI to login to the Admin panel of Magento System, set the base URL: 
+
+    sudo bin/magento setup:store-config:set --base-url=http://www.example.com
+
+ Use the `admin-username` and `admin-password` to login to the Magento system on your browser.
  Now you are good to exit from the magento user and login back as the root.
  
 Magento uses `cron` to perform its tasks. When you have logged in the Admin panel in the browser you would have seen the error saying cron jobs are not set.
