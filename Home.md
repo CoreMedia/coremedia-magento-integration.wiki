@@ -46,7 +46,9 @@ drwxr-xr-x 3 magento apache   26 Dec  4 08:50 CoreMedia
 ```
 * In the LC3 workspace create a module _modules/extensions/magento_ and copy the other folders plus _pom.xml_ from the checked-out sources to this new folder.
 * Add _magento_ to _managed-extensions.txt_ and run 
-```mvn dependency:copy -Dartifact=com.coremedia.tools.extensions:extensions:1.6:jar:all -DlocalRepositoryDirectory=extensions-tool -Dtransitive=false -DoutputDirectory=tool -Dmdep.stripVersion=true -Dmdep.stripClassifier=true```
+```
+mvn dependency:copy -Dartifact=com.coremedia.tools.extensions:extensions:1.6:jar:all -DlocalRepositoryDirectory=extensions-tool -Dtransitive=false -DoutputDirectory=tool -Dmdep.stripVersion=true -Dmdep.stripClassifier=true
+```
 
 ```
 java -jar tool/extensions.jar --task synchronize --extension-config-file workspace-configuration/extensions/extension-config.properties --task-input-file workspace-configuration/extensions/managed-extensions.txt
@@ -118,5 +120,6 @@ java -jar tool/extensions.jar --task synchronize --extension-config-file workspa
 }
 ```
 * Import the _Luma_ demo content onto your box:
+
 ```/opt/coremedia/content-management-server-tools/bin/cm serverimport -u admin -p admin -r content/```
  
