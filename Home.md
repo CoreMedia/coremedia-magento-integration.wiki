@@ -48,10 +48,12 @@ drwxr-xr-x 3 magento apache   26 Dec  4 08:50 CoreMedia
 * Add _magento_ to _managed-extensions.txt_ and run 
 ```mvn dependency:copy -Dartifact=com.coremedia.tools.extensions:extensions:1.6:jar:all -DlocalRepositoryDirectory=extensions-tool -Dtransitive=false -DoutputDirectory=tool -Dmdep.stripVersion=true -Dmdep.stripClassifier=true```
 
-```java -jar tool/extensions.jar --task synchronize --extension-config-file workspace-configuration/extensions/extension-config.properties --task-input-file workspace-configuration/extensions/managed-extensions.txt
+```
+java -jar tool/extensions.jar --task synchronize --extension-config-file workspace-configuration/extensions/extension-config.properties --task-input-file workspace-configuration/extensions/managed-extensions.txt
 ```
 * Provide an adapted node definition for LC deployment: 
-```{
+```
+{
   "blueprint": {
     "hostname": "cm9",
     "loopback_hostname": "localhost",
@@ -113,7 +115,8 @@ drwxr-xr-x 3 magento apache   26 Dec  4 08:50 CoreMedia
     "recipe[blueprint-lc3-magento::test-data-config]",
     "recipe[blueprint-dev-tooling::content]"
   ]
-}```
+}
+```
 * Import the _Luma_ demo content onto your box: 
 ```/opt/coremedia/content-management-server-tools/bin/cm serverimport -u admin -p admin -r content/```
  
