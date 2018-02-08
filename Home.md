@@ -30,13 +30,13 @@ Follow the [Magento Intstallation](Magento-Installation) guide to install the wi
 
 ## Integrating Magento with CoreMedia LiveContext 3
 * Follow [Magento Installation with CoreMedia Widget](https://confluence.coremedia.com/display/products/Magento+Installation+with+CoreMedia+Widget) and [Magento Installation](magento-installation).
-* Complete Apache HTTPD configuration for SSL according to Wiki page [Magento Installation](magento-installation) and the [centOS Wiki](https://wiki.centos.org/HowTos/Https). Note that the SSL config given in the Wiki is just a snippet that is to be included in a fully-fledged _VirtualHost_ configuration for SSL.
-* After installation of MySQL change _root_ password in MySQL shell (including allowance for weak passwords - 8 chars min):
+* Complete the Apache HTTPD configuration for SSL according to the Wiki page [Magento Installation](magento-installation) and the [centOS Wiki](https://wiki.centos.org/HowTos/Https). Note that the SSL config given in the Wiki is just a snippet that is to be included in a fully-fledged _VirtualHost_ configuration for SSL.
+* After installing MySQL change _root_ password in MySQL shell (including allowance for weak passwords - 8 chars min):
 ```
 SET GLOBAL validate_password_policy=LOW;
 alter user 'root'@'localhost' identified by '***';
 ```
-* Navigate to the admin interface at [https://www.example.com/admin_pim7zv](https://www.example.com/admin_pim7zv). Log in with _admin_/_Coremedia@2017_.
+* Navigate to the admin interface at [https://www.example.com/admin_pim7zv](https://www.example.com/admin_pim7zv). Log in with _admin_ / _Coremedia@2017_.
 * Access the Magento demo site at [http://www.example.com](http://www.example.com).
 * Checkout _https://github.com/CoreMedia/coremedia-magento-integration.git_
 * Copy the Magento connector (module _magento-connector_ in the checked-out sources). Make sure the following folder contents exist in */var/www/html/example.com/public_html/app/code*:
@@ -46,7 +46,8 @@ drwxr-xr-x 3 magento apache   26 Dec  4 08:50 CoreMedia
 ```
 * In the LC3 workspace create a module _modules/extensions/magento_ and copy the other folders plus _pom.xml_ from the checked-out sources to this new folder.
 * Add _magento_ to _managed-extensions.txt_ and run 
-```mvn dependency:copy -Dartifact=com.coremedia.tools.extensions:extensions:1.6:jar:all -DlocalRepositoryDirectory=extensions-tool -Dtransitive=false -DoutputDirectory=tool -Dmdep.stripVersion=true -Dmdep.stripClassifier=true``` 
+```mvn dependency:copy -Dartifact=com.coremedia.tools.extensions:extensions:1.6:jar:all -DlocalRepositoryDirectory=extensions-tool -Dtransitive=false -DoutputDirectory=tool -Dmdep.stripVersion=true -Dmdep.stripClassifier=true```
+
 ```java -jar tool/extensions.jar --task synchronize --extension-config-file workspace-configuration/extensions/extension-config.properties --task-input-file workspace-configuration/extensions/managed-extensions.txt
 ```
 * Provide an adapted node definition for LC deployment: 
