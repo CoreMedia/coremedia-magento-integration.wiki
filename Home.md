@@ -117,6 +117,6 @@ java -jar tool/extensions.jar --task synchronize --extension-config-file workspa
   ]
 }
 ```
-* Import the _Luma_ demo content onto your box: 
+* Import the _Luma_ demo content onto your box:
 ```/opt/coremedia/content-management-server-tools/bin/cm serverimport -u admin -p admin -r content/```
  
