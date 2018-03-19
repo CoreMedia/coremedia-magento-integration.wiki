@@ -38,6 +38,7 @@ Configure the `etc/httpd/conf.d/vhost.conf` file or create the file in case ther
 
     </VirtualHost>
 
+Note that the SSL config given is just a snippet that is to be included in a fully-fledged _VirtualHost_ configuration for SSL. For more information, see the [centOS Wiki](https://wiki.centos.org/HowTos/Https).
 
 Restart the Apache server : 
 `service httpd restart`
@@ -78,6 +79,12 @@ When starting the MySQL for the first time, a temporary password is generated fo
 Create the new password by executing the `mysql_secure_installation` script from the console. Give the old password and set the new password of your choice. Now login to the MySQL shell with the new password
 
      mysql -u root -p
+
+Change the _root_ password in MySQL shell (including allowance for weak passwords - 8 chars min):
+```
+SET GLOBAL validate_password_policy=LOW;
+alter user 'root'@'localhost' identified by '***';
+```
      
 We have to create a Magento Database and set permissions for the database. Run the following script in the MySQL shell and exit the MySQL shell.
 
@@ -184,9 +191,16 @@ Now you can visit the Luma site(Magento demo website) from the browser.
 #### Adding the Magento LC Connector
 
 In order to get the CMS components in the Luma Site there are a few steps to be performed. 
-First copy the folder magento-connector into your remote machine: `path/to/workspace/modules/extensions/magento/magento-connector`. 
-You can create a zip file of the folder and copy it to the remote machine using scp. 
-Unzip the folder in `/var/www/html/example.com/public_html/app/code`. 
+First copy the folder magento-connector into your remote machine: (module _magento-connector_ in the checked-out sources from _https://github.com/CoreMedia/coremedia-magento-integration.git_)
+`path/to/workspace/modules/extensions/magento/magento-connector`.
+You can create a zip file of the folder and copy it to the remote machine using scp.
+
+Unzip the folder in `/var/www/html/example.com/public_html/app/code`. Make sure the following folder contents exist:
+```
+drwxr-xr-x 3 magento apache   26 Dec  4 08:50 CoreMedia
+-rw-r--r-- 1 magento apache 1177 Dec  4 08:50 coremedia_widget_instance_export.sql
+```
+
 Now you have all the PHP files for the customization of Magento with Coremedia Components. 
 For the changes to take effect run the following commands after navigating to `/var/www/html/example.com/public_html`.
 
