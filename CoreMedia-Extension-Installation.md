@@ -28,7 +28,7 @@ using the CAE configuration as follows:
 This extension works as-is for CoreMedia LiveContext SAP Hybris installations works and for IBM Websphere Commerce installations if the IBM components in the workspace are disabled.
 Refer to [this link](https://documentation.coremedia.com/livecontext-3-for-ibm-wcs/artifacts/1707/webhelp/coremedia-en/content/projectExtensions.html) to check how to disable extensions using the Coremedia Extension Tool. 
 
-The extension tool can be downloaded from the Maven repository with the following command. 
+The extension tool can be downloaded from the Maven repository:
 Run this command from `/path/to/workspace/workspace-configuration/extension/`. 
 
 ```
