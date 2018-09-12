@@ -142,7 +142,7 @@ A sample lc3-magento-single.json is given below
 Navigate to folder  `C:\app\GitRepo\dxp8-blueprint\modules\cmd-tools\cms-tools-application\target\cms-tools\bin` and run the folowing command. Replace the 'url' with the url of your machine. Use sh cm command for linux machines and cm64 for Windows machine.
 
 ```
-cm64 serverimport -u admin -p admin --url http://ip-of-machine/coremedia/ior --bloburl http://storage.coremedia.vm/cms/blueprint/test-data/blobs/ --verbose -r "C:\app\export"
+cm64 serverimport -u admin -p admin --url http://ip-of-machine/coremedia/ior --bloburl http://storage.coremedia.vm/cms/blueprint/test-data/blobs/ --verbose -r "<BLUEPRINT_WORKSPACE_FOLDER>/blueprint/modules/extensions/magento/test-data/content"
 ```
 
 Now you can verify the deployment by checking the Studio and have the following library structure. 
